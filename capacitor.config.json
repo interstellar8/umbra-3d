@@ -1,0 +1,10 @@
+{
+  "appId": "com.interstellar8.umbra3d",
+  "appName": "برزخ ۳بعدی",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0c0d10",
+    "allowMixedContent": false
+  }
+}

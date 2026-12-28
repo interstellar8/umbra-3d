@@ -1,0 +1,18 @@
+{
+  "name": "umbra-3d-limbo-style",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UMBRA 3D (\u0628\u0631\u0632\u062e \u06f3\u0628\u0639\u062f\u06cc) \u2014 3D silhouette puzzle-platformer packaged with Capacitor for Android",
+  "scripts": {
+    "copy:three": "node -e \"const fs=require('fs'); fs.copyFileSync('node_modules/three/build/three.min.js','www/three.min.js');\"",
+    "sync": "npm run copy:three && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
