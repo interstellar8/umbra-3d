@@ -1,0 +1,26 @@
+{
+  "name": "برزخ ۳بعدی — Umbra 3D",
+  "short_name": "Umbra 3D",
+  "description": "بازی پازل-پلتفرمر سه‌بعدی سایه‌ای الهام‌گرفته از Limbo با ۱۰ مرحله چالش‌برانگیز",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0c0d10",
+  "theme_color": "#0c0d10",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
