@@ -12,6 +12,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Restore www/index.html from payload
+        run: |
+          if [ -f "www/index_html_gz.b64.txt" ]; then
+            base64 -d www/index_html_gz.b64.txt | gunzip > www/index.html
+            rm -f www/index_html_gz.b64.txt
+          fi
+          ls -lh www/index.html
+
       - name: Setup Node.js 20
         uses: actions/setup-node@v4
         with:
